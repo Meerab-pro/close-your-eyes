@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Close Your Eyes</title><meta name="description" content="Close your eyes. Touch a famous painting. Hear what is in it."><meta name="theme-color" content="#0d0b10">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="css/style.css"></head><body>
+<div class="room" aria-hidden="true"><div class="floor"></div><div class="lamp"></div></div>
+<main>
+<div class="hang" id="hang"><div class="frame"><div class="art" id="art" tabindex="-1"><img id="pic" alt=""><canvas id="trail"></canvas><div class="cloth" id="cloth">?</div><div class="tag" id="tag" hidden></div></div></div></div>
+<nav class="bar"><a href="own.html">Use your own picture</a><a href="about.html">About</a></nav>
+<section class="say" id="say"></section>
+</main>
+<div class="lid t"></div><div class="lid b"></div>
+<div class="pad" id="pad" tabindex="0" role="application" aria-label="Hidden painting. Move with a finger, a mouse or the arrow keys to hear it. Press Space to hear the name of a part." hidden><canvas id="glow"></canvas></div>
+<div class="hint" id="hint" hidden></div><div class="dark" id="dark" hidden><button id="open" class="ghost">Open my eyes</button></div>
+<div class="sr" id="live" aria-live="polite"></div>
+<script src="js/noise.js"></script><script src="js/look.js"></script><script src="js/ear.js"></script><script src="js/paintings.js"></script><script src="js/play.js"></script>
+</body></html>

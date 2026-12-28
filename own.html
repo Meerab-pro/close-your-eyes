@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Use your own picture · Close Your Eyes</title><meta name="theme-color" content="#0d0b10"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="css/style.css"></head><body>
+<div class="page"><header><a href="index.html">Close Your Eyes</a><a href="about.html">About</a></header>
+<main><h1>Let someone hear your picture.</h1><p class="lead">Choose a photo, circle the things in it, and send it to someone who can’t see it.</p>
+<div class="stage"><div class="row"><button id="choose">Choose a picture</button><button id="example" class="ghost">Try an example</button><input type="file" id="file" accept="image/*" hidden></div>
+<h2 id="now" tabindex="-1" aria-live="polite" style="margin:6px 0 0;text-align:center" hidden></h2>
+<div class="frame" id="frame" hidden><div class="art" id="art" tabindex="0" role="application" aria-label="Your picture. Move with a finger, a mouse or the arrow keys to hear it."><canvas id="pic"></canvas><canvas id="ink"></canvas><div class="tag" id="tag" hidden></div></div></div>
+<div class="row" id="tools" hidden><button id="name">Circle a thing</button><button id="save" class="ghost">Save it for a friend</button></div>
+<div class="chips" id="list"></div><p id="note" style="text-align:center">Your picture stays on your device. It is never uploaded.</p></div></main></div>
+<dialog id="ask"><form method="dialog" id="form"><h2>What is this?</h2><label class="sr" for="what">Name</label><input type="text" id="what" maxlength="40" placeholder="My dog" autocomplete="off"><p style="margin-bottom:10px">What should it sound like?</p><div class="chips" id="sounds"></div><div class="row" style="justify-content:flex-start"><button value="ok">Add it</button><button value="no" class="ghost" formnovalidate>Cancel</button></div></form></dialog>
+<script src="js/noise.js"></script><script src="js/look.js"></script><script src="js/ear.js"></script><script src="js/friend.js"></script><script src="js/own.js"></script></body></html>
